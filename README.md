@@ -1,8 +1,6 @@
 # social-media-addiction-analysis
 Exploratory data analysis of student social media usage, addiction scores, academic performance, sleep patterns, and mental health using Python.
 
-# Social Media Addiction Analysis
-
 ## Project Overview
 This project explores social media usage patterns among students and examines their associations with academic performance, sleep duration, mental health scores, and social media addiction.
 
